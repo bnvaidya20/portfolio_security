@@ -1490,41 +1490,101 @@
                 </div>
             </div>
             
-            <!-- Project 3.20 -->
-            <div class="project" id="ra3.20">
+            <!-- Project 3.21 -->
+            <div class="project" id="ra3.21">
                 <div class="project-header">
                     <div>
-                        <span class="project-number">3.20</span>
-                        <h2>Optimizing Bikesharing with Quantum-Inspired Techniques: Demand Prediction and Fleet Rebalancing</h2>
+                        <span class="project-number">3.21</span>
+                        <h2>AI-Driven Attack Chain Analysis and Resilience of Agent-Based Automated CAEV Charging Infrastructure</h2>
                     </div>
-                    <div></div>
                 </div>
-                
-                <p>This work presents a comprehensive, quantum-inspired optimization framework aimed at improving the operational efficiency of urban bikesharing systems through enhanced demand prediction and optimized fleet rebalancing. Bikesharing has become a critical component of sustainable urban mobility, yet operators consistently face challenges such as spatial–temporal demand imbalance, bike shortages at high-demand stations, and surplus inventory at low-demand locations. Traditional forecasting and optimization approaches often struggle with the nonlinear, dynamic, and data-intensive nature of these systems.</p>
-                
-                <h3>Quantum-Inspired Approach</h3>
-                <p>To address these challenges, the study introduces <strong>quantum-inspired machine learning and optimization techniques</strong>, which adapt principles from quantum mechanics—such as superposition, tunneling, and high-dimensional state representation—for use on classical computing platforms. The objective is twofold: accurately predict bikesharing demand and compute efficient bike redistribution strategies that minimize imbalance and operational cost while improving user satisfaction.</p>
-                
-                <div class="feature-grid">
-                    <div class="feature-card">
-                        <h4>Demand Prediction with QINN</h4>
-                        <p>For <strong>demand prediction</strong>, the framework employs a Quantum-Inspired Neural Network (QINN). Unlike conventional neural networks, the QINN integrates adaptive learning rates influenced by quantum-inspired gradient dynamics, enabling the model to escape local minima more effectively.</p>
+                <p>This work describes a programme to investigate how attacks on AI-driven electric vehicle charging can spread from software into physical infrastructure, and how well layered defences contain them. The work centres on a simulated cyber-physical testbed, built one layer at a time, integrated early and validated against operational and security scenarios.</p>
+
+                <div class="module-grid">
+                    <div class="module-card">
+                        <h4>Phase 1: Threat modelling (months 1–2)</h4>
+                        <p>The system is divided into six trust zones. Threats are identified using STRIDE and MITRE ATLAS, then connected into attack-chain graphs showing how one compromise enables the next. Risks specific to wireless and robotic-arm charging receive separate analysis.</p>
                     </div>
                     
-                    <div class="feature-card">
-                        <h4>Fleet Rebalancing Optimization</h4>
-                        <p>For <strong>fleet rebalancing</strong>, the study formulates bike redistribution as an optimization problem that minimizes the imbalance between predicted demand and actual bike availability across stations. Quantum-inspired optimization methods—such as simulated annealing-like dynamics and gradient-based solvers—are applied to identify efficient redistribution strategies under realistic constraints.</p>
+                    <div class="module-card">
+                        <h4>Phase 2: Digital twin (months 2–5)</h4>
+                        <p>OpenDSS models the distribution grid, and simplified models represent the two charging methods. Vehicle, station, fleet management and grid agents coordinate charging. Mock registries supply models, tools, data and configurations, while monitoring collects telemetry across the system. Baseline runs confirm normal and peak-demand behaviour.</p>
+                    </div>
+                    
+                    <div class="module-card">
+                        <h4>Phase 3: Attack scenarios (months 4–7)</h4>
+                        <p>Fifteen scenarios are defined:</p>
+                         <ul class="feature-list">
+                             <li>Four development scenarios cover data poisoning, model backdoors, version rollback and validation manipulation.</li>
+                             <li>Seven deployment scenarios cover prompt injection, message and state tampering, unauthorised tool use, false charger signals and suppressed foreign-object detection.</li>
+ <li>Four supply-chain scenarios cover compromised updates, tools, configurations and shared libraries.</li>
+                         </ul> 
+<p>Five multi-stage chains (C1–C5) combine these to examine consequences such as charging failure, voltage violations, transformer overload and unsafe wireless charging.</p>
+                    </div>
+
+                    <div class="module-card">
+                        <h4> Phase 4: AI red-team evaluation (months 6–9)</h4>
+                        <p> A language model composes attacks from the approved library, with chains limited to five stages and checked for logical validity. Results are compared with fixed test suites. The difference in attack success, called the Adaptive Evaluation Gap, shows what static testing may miss.</p>
+
+                    </div>
+
+                    <div class="module-card">
+                        <h4> Phase 5: Defences (months 8–10) </h4>
+                        <p> A language model composes attacks from the approved library, with chains limited to five stages and checked for logical validity. Results are compared with fixed test suites. The difference in attack success, called the Adaptive Evaluation Gap, shows what static testing may miss.</p>
+                        <p>Four configurations support comparison:</p>
+                        <div class="t"><table>
+                        <thead>
+                        <tr>
+                        <th>Configuration</th>
+                        <th>Controller</th>
+                        <th>Defences</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                        <td>B0</td>
+                        <td>Rule-based</td>
+                        <td>None</td>
+                        </tr>
+                        <tr>
+                        <td>B1</td>
+                        <td>Agentic</td>
+                        <td>None</td>
+                        </tr>
+                        <tr>
+                        <td>B2</td>
+                        <td>Agentic</td>
+                        <td>Runtime monitoring and containment</td>
+                        </tr>
+                        <tr>
+                        <td>B3</td>
+                        <td>Agentic</td>
+                        <td>All four layers</td>
+                        </tr>
+                        </tbody>
+                        </table></div>
+                    </div>
+                    <div class="module-card">
+                        <h4> Phase 6: Evaluation and validation (months 10–12)</h4>
+                        <p> A language model composes attacks from the approved library, with chains limited to five stages and checked for logical validity. Results are compared with fixed test suites. The difference in attack success, called the Adaptive Evaluation Gap, shows what static testing may miss.</p>
+                        <p>Eight experiment groups are each run at least 30 times. The main comparisons use a mixed wireless and robotic fleet with matched random seeds, while two single-method groups compare the charging technologies. Five hypotheses ask whether:</p>
+                        <ul>
+                        <li>agentic control expands the attack surface;</li>
+                        <li>chained attacks increase operational impact;</li>
+                        <li>wireless and robotic charging carry different risks;</li>
+                        <li>adaptive testing finds more than static testing; and</li>
+                        <li>layered defences reduce attack success and impact.</li>
+                        </ul>
+                        <p>Analysis includes significance tests, effect sizes, confidence intervals, multiple-comparison corrections and sensitivity testing. A reproducibility audit reruns selected experiments.</p>
                     </div>
                 </div>
-                
-                <h3>Implementation & Evaluation</h3>
-                <p>The framework is implemented and evaluated using the <strong>SF Bay Area Bikeshare dataset</strong>, which integrates trip records, station metadata, and weather information. Empirical results demonstrate that quantum-inspired demand prediction achieves higher forecasting accuracy than traditional baselines, while the rebalancing optimization substantially reduces supply–demand mismatch.</p>
-                
                 <div class="highlight-box">
-                    <h4>Conclusion</h4>
-                    <p>Overall, this study demonstrates that <strong>quantum-inspired techniques offer a powerful and scalable alternative</strong> for managing complex urban mobility systems. While acknowledging computational complexity and assumptions of stationarity as limitations, the work highlights strong potential for extension to real-time IoT-enabled bikesharing systems and other shared mobility services. It establishes a forward-looking foundation for applying quantum-inspired optimization to large-scale, data-driven transportation challenges.</p>
+                    <h4>Governance and deliverables</h4>
+                    <p>All testing remains within a simulation. Scenario review, restricted access, abstract attack descriptions and publication screening limit dual-use risk. Expected outputs include a packaged testbed, documentation, a scenario catalogue, experimental results and two manuscript drafts. Each phase ends with validation checkpoints that must be met before the next proceeds.</p>
                 </div>
-            </div>
+            </div>  
+            
+
         </div>
         
         <footer>

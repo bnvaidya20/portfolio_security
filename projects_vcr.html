@@ -149,6 +149,11 @@
             gap: 15px;
             margin: 15px 0;
         }
+
+        .feature-grid-uno {
+            display: grid;
+            grid-template-columns: auto;
+        }
         
         .feature-card {
             background-color: #f8f9fa;
@@ -186,6 +191,28 @@
         
         .comparison-table tr:nth-child(even) {
             background-color: #f8f9fa;
+        }
+
+        .module-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .module-card {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+        
+        .module-card h4 {
+            color: #075985;
+            border-bottom: 2px solid #0891b2;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
         }
         
         .tool-list {
@@ -251,7 +278,15 @@
             font-weight: bold;
             margin-bottom: 10px;
         }
-        
+
+        ol.trip{list-style:none;margin:1rem 0;padding:0}
+        ol.trip li{position:relative;padding:0 0 .9rem 1.7rem}
+        ol.trip li::before{content:"";position:absolute;left:0;top:.45rem;width:.6rem;height:.6rem;border:3px solid var(--route);border-radius:50%;background:var(--bg)}
+        ol.trip li:not(:last-child)::after{content:"";position:absolute;left:.35rem;top:1.25rem;bottom:-.4rem;width:3px;background:var(--route)}
+
+        table{width:100%;border-collapse:collapse;background:var(--panel)}
+        th,td{text-align:left;padding:.45rem .7rem;border-bottom:1px solid var(--line);vertical-align:top}        
+
         @media (max-width: 768px) {
             .project-header {
                 flex-direction: column;
@@ -263,6 +298,10 @@
             }
             
             .feature-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-grid-uno {
                 grid-template-columns: 1fr;
             }
             
@@ -572,9 +611,9 @@
                 
                 <h3>Composite Risk Outcomes</h3>
                 <ul>
-                    <li><strong>High Risk:</strong> Score ≥ 0.7 (e.g., NRO + STRA or sanctions)</li>
-                    <li><strong>Moderate Risk:</strong> 0.4 ≤ Score < 0.7</li>
-                    <li><strong>Low Risk:</strong> Score < 0.4</li>
+                    <li><strong>High Risk:</strong> Score &le; 0.7 (e.g., NRO + STRA or sanctions)</li>
+                    <li><strong>Moderate Risk:</strong> 0.4 &le; Score &lt; 0.7</li>
+                    <li><strong>Low Risk:</strong> Score &lt; 0.4</li>
                 </ul>
             </div>
             
@@ -1062,6 +1101,258 @@
                     <p>PROMETHEUS represents a paradigm shift in ICS cybersecurity maturity assessment, unifying temporal graph neural networks, variational autoencoders, domain-adapted LLMs, and reinforcement learning into a single, cohesive architecture. By delivering dynamic, objective, and explainable maturity intelligence, it eliminates assessment fatigue and provides actionable, investment-optimized roadmaps—positioning itself as a foundational reference implementation for emerging global critical infrastructure cybersecurity regulations.</p>
                 </div>
             </div>
+
+            <!-- Project 2.14 -->            
+            <div class="project" id="vcr2.14">
+                <div class="project-header">
+                    <div>
+                        <span class="project-number">2.14</span>
+                        <h2>Research Security Management System</h2>
+                    </div>
+                    <div></div>
+                </div>
+                
+                <div class="executive-summary">
+                    <h3>Executive Summary</h3>
+                    <p>Research Security Management System (RSMS) is a centralized tracking system specifically for managing the grant application process and compliance monitoring. It is a custom-built tool that tracked:</p>
+                    <ul>
+                        <li>All active grant applications requiring security review.</li>
+                        <li>Key deadlines (funder submission dates, internal review dates).</li>
+                        <li>Status of each review (not started, in progress, completed, flagged for escalation).</li>
+                        <li>Document version control for risk assessments and mitigation plans.</li>
+                        <il>Audit trail of all actions and decisions.</il>
+                    </ul>                    
+                </div>
+
+                <h4>1. Deployment Philosophy and Technology Selection</h4>
+                <p>Three platforms formed the technology backbone of the RSMS: Microsoft OneDrive for personal and working document storage, Microsoft SharePoint for shared team document libraries and access-controlled repositories, and Google Sheets as the live operational tracking and dashboard engine.</p>
+
+                <h4>2. Google Sheets — The Operational Tracking Engine</h4>
+                <p>Google Sheets served as the primary user-facing interface of the RSMS — the environment where day-to-day tracking activity occurred, where status was updated in real time, and where dashboards surfaced the compliance picture across all active files.</p>
+
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <h4>Master Registry</h4>
+                        <ul>
+                            <li>One row per file; standardized field set across all cases</li>
+                            <li>Primary operational interface; single source of truth for all active files</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>Deadline Tracker</h4>
+                        <ul>
+                            <li>Date formulas + conditional formatting for colour-coded urgency</li>
+                            <li>Daily priority queue; prevents deadline misses across concurrent cases</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>Dashboards</h4>
+                        <ul>
+                            <li>Auto-refreshing aggregates from Registry and Tracker sheets</li>
+                            <li>Stakeholder reporting; leadership briefings; portfolio-level oversight</li>
+                        </ul>
+                    </div>
+
+                    <div class="feature-card">
+                        <h4>Partner Vetting</h4>
+                        <ul>
+                            <li>Per-partner screening stage with linked SharePoint documentation</li>
+                            <li>Pre-award gating; identifies application bottlenecks in real time</li>
+                        </ul>
+                    </div>
+
+                    <div class="feature-card">
+                        <h4>Post-Award Register</h4>
+                        <ul>
+                            <li>Per-project obligation tracking with condition clearance status</li>
+                            <li>Post-award compliance monitoring; prevents missed reporting obligations</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h4>3. SharePoint — The Shared Compliance Repository</h4>
+                <p>While Google Sheets handled live operational tracking, SharePoint served as the institutional document repository — the environment where completed assessments, signed approvals, risk mitigation plans, and correspondence were stored in a structured, access-controlled, and audit-ready format. SharePoint was the system of record; Google Sheets was the system of work.</p>                
+            </div>
+
+            <!-- Project 2.15 -->            
+            <div class="project" id="vcr2.15">
+                <div class="project-header">
+                    <div>
+                        <span class="project-number">2.15</span>
+                        <h2>Aegis-Transit: AI-Based Risk Assessment for Smart Mobility Systems</h2>
+                    </div>
+                    <div></div>
+                </div>
+                
+                <div class="executive-summary">
+                    <h3>Executive Summary</h3>
+                    <p>Project Aegis-Transit is a municipal smart-mobility pilot deploying eight Level-4 Autonomous Micro-Transit Shuttles across a 12 km<sup>2</sup> geofenced urban district (&#8804;40 km/h, 06:00–22:00). Governed by the Smart Mobility AI Risk Committee (SMAIRC), the initiative operationalizes NIST AI RMF 1.0 and the NIST AI 600-1 (Generative AI Profile) to achieve high-assurance, socio-technically inclusive municipal transit.</p>                    
+                </div>
+
+                <h4>1. Dual-AI Architecture & Safety Invariants</h4>
+                <p>The architecture enforces strict structural and functional isolation between deterministic perception/control and probabilistic reasoning:</p>
+
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <h4>PPE v2.4 (Perception & Path-Planning)</h4>
+                        <ul>
+                            <li>A multi-modal 3D Vision Transformer (BEVFormer) fusing cameras, LiDAR, 4D radar, and thermal sensors on an NVIDIA Drive Orin SoC (mAP 0.684, NDS 0.731, p99 latency 28.4 ms).</li>
+                            <li> It feeds a deterministic Model Predictive Control (MPC) planner for real-time actuation.</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>TMC-LLM v1.1 (Traffic Management Copilot)</h4>
+                        <ul>
+                            <li>An 8B Llama-3-derived model (QLoRA + DPO) utilizing RAG on V2X and municipal feeds to advise 16 remote teleoperators.</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>Core Safety Invariant</h4>
+                        <ul>
+                            <li>TMC-LLM cannot directly actuate vehicle kinetics.</li>
+                            <li>All generative routing overrides require human teleoperator sign-off and must validate against deterministic MPC safety envelopes and Minimal Risk Condition (MRC) fallbacks.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h4>2. Risk Taxonomy, Lifecycle & Two-Layer Scoring Engine</h4>
+                <p>The project establishes a 10-category operational risk taxonomy covering accuracy, bias, transparency, privacy, security, safety, accountability, human-AI interaction, societal impact and supply chain. They are mapped to NIST’s 7 Trustworthy AI characteristics, expanded by 12 GenAI-specific risks across a 6-stage lifecycle (Classify, Map, Identify, Measure, Prioritize, Monitor).</p>
+
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <h4>Layer 1 (Trustworthiness Rubrics)</h4>
+                        <ul>
+                            <li>Evaluates Validity, Fairness, Security, Transparency, Privacy, Safety, and Accountability on a 1–5 scale.</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>Layer 2 (Quantitative Tolerance Matrix, R=L×SR=L×S, Scale 1–25):</h4>
+                        <ul>
+                            <li>Low (1–5): Accept & Monitor.</li>
+                            <li>Medium (6–10): Tolerable via ALARP controls; monthly reviews.</li>
+                            <li>High (12–15): Requires Human-in-the-Loop (HITL) and 48-hour SMAIRC approval.</li>
+                            <li>Critical (16–25): Mandatory fleet hard-stop (&lt;60s MRC curbside halt).</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h4>3. Red-Teaming, Mitigations & Fairness</h4>
+                <p>Empirical red-teaming across 1,500 adversarial scenarios demonstrated dramatic post-mitigation vulnerability reductions:</p>   
+                <div class="feature-grid-uno">
+                    <div class="feature-card">
+                        <ul>
+                            <li>Phantom Clearance: 18.4% &rarr;&rarr; 0.0% (Epistemic abstention via DPO).</li>
+                            <li>Temporal Conflation: 14.8% &rarr;&rarr; 0.4% (Mandatory telemetry freshness checks).</li>
+                            <li>V2X Prompt Injection: 31.0% &rarr;&rarr; 0.2% (Schema Sanitizer stripping free-text &gt;16 chars).</li>
+                            <li>Dispatch Gentrification: 22.6% &rarr;&rarr; 0.0% (Dispatch moved from LLM to a deterministic linear program with a strict +++++++++++++++++++++++++++++++++++++++90s wait-time variance across zones).</li>
+                            <li>Phantom Clearance: 18.4% &rarr;&rarr; 0.0% (Epistemic abstention via DPO).</li>
+                            <li>Pedestrian Equity: Fine-tuning PPE on 85,000 assistive mobility annotations cut Equal Opportunity Difference (EOD) for disabled pedestrians from 0.068 to 0.011.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h4>4. Socio-Technical Impact & Workforce Transition</h4>
+                <div class="feature-grid-uno">
+                    <div class="feature-card">
+                        <ul>
+                            <li>Labor: Zero driver displacement; 16 municipal bus drivers upskilled as Remote Fleet Teleoperators at full salary parity.</li>
+                            <li>Accessibility: Integrated automated wheelchair ramps and accessible physical/digital emergency stops.</li>
+                            <li>Environment: Edge computing draws 420W (&sim;6.5% battery range impact), offset by smooth MPC profiles yielding a 38% reduction in brake-dust particulate emissions.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h4>5. GRC Platform & Implementation Roadmap</h4>
+                <div class="feature-grid-uno">
+                    <div class="feature-card">
+                        <ul>
+                            <li>Governance & Tech Stack: 17 core artifacts (Unified Model Cards, 20-field Risk Register covering risks AT-001–AT-010). The platform integrates Evidently AI (drift), Fairlearn (equity), SHAP/heatmaps (explainability), RAGAS/OWASP (GenAI auditing), and immutable WORM storage.</li>
+                            <li>Emergency Controls: Fleet Hard-Stop executed in &lt;60s; N-1 Over-The-Air (OTA) firmware&sol;model rollback verified at 142s (against a 180s threshold).</li>
+                            <li>Environment: Edge computing draws 420W (~6.5% battery range impact), offset by smooth MPC profiles yielding a 38% reduction in brake-dust particulate emissions.</li>
+                            <li>24-Week Phased Rollout:
+                                <ol>
+                                    <li>Govern (W1–4): SMAIRC charter, RACI definition, supply-chain verification.</li>
+                                    <li>Map (W5–8): ODD spatial mapping, Fault-Tree Analysis, public workshops.</li>
+                                    <li>Measure (W9–16): 100k CARLA simulation miles, red-teaming, 4-week shadow mode.</li>
+                                    <li>Manage (W17–24): Live pilot launch, continuous drift audits, City Council final review.</li>
+                                </ol>
+                            </li>
+                        </ul>
+                    </div>
+                </div>                
+
+                <p>Through this rigorous, evidence-based framework, Aegis-Transit bridges cutting-edge autonomous mobility with stringent municipal safety, privacy, and equity mandates, achieving full pilot deployment authorization.</p>
+            </div>
+
+            <!-- Project 2.16 -->            
+            <div class="project" id="vcr2.16">
+                <div class="project-header">
+                    <div>
+                        <span class="project-number">2.16</span>
+                        <h2>Continuous Trip Authorization and Identity Threat Intelligence for Autonomous Electric Vehicle Ride-Hailing</h2>
+                    </div>
+                    <div></div>
+                </div>
+                
+                <div class="executive-summary">
+                    <p>This implementation guide sets out a six-month research programme for protecting riders and fleets in driverless ride-hailing. Its central idea is that identity should be checked throughout a trip, not only at login, and that no security response should endanger a passenger. The work relies on synthetic rider data and collects no real rider records; the only human participants are 8–12 interviewed experts.</p>
+                </div>
+
+                <div class="module-grid">
+                    <div class="module-card">
+                        <h4>Foundations and threat model</h4>
+                        <p>Setup covers ethics approval, dataset licences, privacy law (GDPR, PIPEDA, BIPA), pre-registered hypotheses and an isolated, containerised lab. The threat model draws on a literature review, documented incidents and expert interviews, structured with STRIDE, LINDDUN, MITRE ATT&amp;CK and ATLAS. Attacks are traced through four stages: identification, profiling, impersonation and exploitation. An “AI uplift” measure compares AI-assisted with conventional attacks on cost, scale, evasion and speed.</p>
+                    </div>
+                    
+                    <div class="module-card">
+                        <h4>Synthetic data and simulation</h4>
+                        <p>The team will generate 100,000 personas calibrated against public mobility data, including commuters, tourists, night-shift workers, minors and riders with accessibility needs. Five datasets cover normal travel, account and device anomalies, coordinated fake accounts, impersonation (including deepfakes) and dispatch abuse such as unauthorised rerouting. A SUMO-based simulator reproduces the ride lifecycle and safeguards such as geofences, fleet validation and remote assistance.</p>
+                    </div>
+                    
+                    <div class="module-card">
+                        <h4>Detection and risk scoring</h4>
+                        <p>Detection combines behavioural anomaly models (Isolation Forest and XGBoost), graph analysis for Sybil account farms, route analysis and threat intelligence shared in STIX 2.1 format. Each checkpoint produces two separate scores from 0 to 100: <strong>fraud risk</strong> and <strong>safety risk</strong>, with reasons attached.</p>
+                    </div>
+
+                    <div class="module-card">
+                        <h4>Authorization across the trip</h4>
+                        <ol class="trip">
+                            <li><strong>Pre-booking:</strong> device, account, payment and reputation checks.</li>
+                            <li><strong>Pickup:</strong> biometric liveness and match, proximity and session integrity.</li>
+                            <li><strong>In-ride:</strong> session continuity, occupancy and route coherence.</li>
+                            <li><strong>Reroute:</strong> requester, device, destination risk and geofence checks.</li>
+                            <li><strong>Drop-off:</strong> route completion and payment integrity.</li>
+                        </ol>
+                        <p>Outcomes include allowing, monitoring, requesting stronger verification, holding, revoking or escalating to a person. Sessions are protected with device-bound tokens (DPoP), mutual TLS between vehicle and cloud, and FIDO2 step-up verification.</p>
+                        <p>Safety rules limit automation. A mid-trip hold or revocation becomes human escalation while the vehicle continues to its original destination. Doors must remain openable, riders who cannot use biometrics get alternatives, and system failures are logged and alerted: trips under way continue, but failure alone never permits boarding or a destination change. High safety scores before boarding go to human review before any revocation.</p>
+                    </div>
+
+                    <div class="module-card">
+                        <h4>Evaluation</h4>
+                        <p>The system is compared with SMS codes plus rules, standard machine learning and graph-only detection. Tests cover accuracy, false alarms, calibration, latency, adaptive attackers, fairness and location privacy. Key targets include:</p>
+                        <table>
+                            <tr><th>Area</th><th>Target</th></tr>
+                            <tr><td>Early detection quality</td><td>PR-AUC above 0.75 on validation data</td></tr>
+                            <tr><td>Speed</td><td>95th-percentile latency under 800 ms</td></tr>
+                            <tr><td>Fairness</td><td>No group’s extra-verification rate above 1.25 times the average</td></tr>
+                            <tr><td>Privacy</td><td>Under 10% performance loss with location coarsened to about 5 km</td></tr>
+                            <tr><td>Safety</td><td>No unsafe stops in any simulation</td></tr>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="feature-grid-uno">
+                    <h4>Timeline and deliverables</h4>
+                    <div class="feature-card">
+                        <p>Month 0 establishes the lab, months 1–2 the threat model and data, months 3–4 the detectors and authorization prototype, and months 5–6 the evaluation and release. Final outputs include a mitigation and policy playbook mapped to NIST 800-63-4, ISO/SAE 21434 and UL 4600, plus an open-source release. The guide describes planned work; its targets are not yet demonstrated results.</p>              
+                    </div>                    
+            </div>
+
         </div>
         
         <footer>

@@ -1281,6 +1281,119 @@
                     </div>
                 </article>
 
+                <!-- VCR Project 2.14 -->
+                <article class="project-container vcr-project" data-category="grc" data-type="vcr">
+                    <div class="project-title">
+                        <span class="project-number">2.14</span>
+                        Research Security Management System (RSMS)
+                        <span class="project-type-tag vcr-tag">VCR</span>
+                    </div>
+                    <div class="project-desc">
+                        <p>The Research Security Management System (RSMS) is a centralized tool for grant tracking and compliance monitoring. It utilizes Google Sheets as a real-time operational engine for managing registries, deadlines, and dashboards. SharePoint serves as the secure system of record for storing assessments and audit-ready documentation. This dual-platform approach ensures rigorous version control and oversight throughout the grant lifecycle, from initial partner vetting to post-award obligations, centralizing all security reviews and risk mitigation efforts within a structured workflow.</p>
+                        <div class="project-category">Governance, Risk & Compliance </div>
+                        <p><strong>Key Components:</strong> Grant processes tracking, compliance monitoring</p>
+                        <p><strong>Technologies:</strong> 
+                            <span class="tech-badge vcr-tech-badge">Microsoft 360 (Excel, SharePoint, OneDrive)</span>
+                            <span class="tech-badge vcr-tech-badge">Google Sheets</span>
+                        </p>
+                        <div class="project-actions">
+                            <a href="projects_vcr.html#vcr2.14" target="_blank" class="github-link vcr-github-link" aria-label="View details for RSMS">
+                                <i class="fas fa-external-link-alt" aria-hidden="true"></i> View Details
+                            </a>
+                            <a href="projects_vcr.html#vcr2.14" target="_blank" class="project-link" aria-label="Learn more about RSMS">
+                                <span class="caption">Learn More</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+
+                <!-- VCR Project 2.15 -->
+                <article class="project-container vcr-project" data-category="grc" data-type="vcr">
+                    <div class="project-title">
+                        <span class="project-number">2.15</span>
+                        AI Risk Assessment for Smart Mobility System
+                        <span class="project-type-tag vcr-tag">VCR</span>
+                    </div>
+                    <div class="project-desc">
+                        <p><strong>Project Aegis-Transit</strong> is a municipal pilot deploying eight Level-4 autonomous shuttles across a 12 km<sup>2</sup> geofenced urban zone (&le;40 km/h, 06:00–22:00). 
+                            Governed by SMAIRC, it operationalizes  NIST’s AI Risk Management Framework (NIST AI RMF 1.0) and NIST AI 600-1 (GenAI Profile) for safe, trustworthy transit.</p>
+                        <div class="project-category">Governance, Risk & Compliance </div>
+                        <p><strong>Key Components:</strong></p>
+                        <ul>
+                            <il><strong>PPE v2.4 (Perception/Planning):</strong> Deterministic BEVFormer fusing camera, LiDAR, 4D radar, and thermal data on NVIDIA Drive Orin (28.4ms p99 latency) feeding Model Predictive Control (MPC);</il>
+                            <il><strong>TMC-LLM v1.1 (Traffic Copilot):</strong>An 8B Llama-3 RAG model advising 16 teleoperators. It cannot actuate steering or braking; overrides require human sign-off and deterministic MPC/MRC safety fallbacks.</il>
+                        </ul>
+                        <p><strong>Governance:</strong></p>
+                        <ul>
+                            <il>Safeguards include V2X prompt sanitization, DPO epistemic abstention, and linear dispatch enforcing &le;&plusmn;90s wait-time variance.</il>
+                            <il>GRC tooling audits bias and drift, backed by a &lt;60s fleet hard-stop and a 142s N-1 OTA rollback.</il>
+                        </ul>
+                        <p><strong>Technology:</strong> 
+                            <span class="tech-badge vcr-tech-badge">Evidently</span>
+                            <span class="tech-badge vcr-tech-badge">Fairlearn</span>
+                            <span class="tech-badge vcr-tech-badge">SHAP</span>
+                            <span class="tech-badge vcr-tech-badge">RAGAS</span>
+                            <span class="tech-badge vcr-tech-badge">WORM logs</span>
+                        </p>
+                        <div class="project-actions">
+                            <a href="projects_vcr.html#vcr2.15" target="_blank" class="github-link vcr-github-link" aria-label="View details for AI Risk Assessment">
+                                <i class="fas fa-external-link-alt" aria-hidden="true"></i> View Details
+                            </a>
+                            <a href="projects_vcr.html#vcr2.15" target="_blank" class="project-link" aria-label="Learn more about AI Risk Assessment">
+                                <span class="caption">Learn More</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- VCR Project 2.16 -->
+                <article class="project-container vcr-project" data-category="ai-ml ics-ot-sec smart-mobility" data-type="vcr">
+                    <div class="project-title">
+                        <span class="project-number">2.16</span>
+                        Continuous Trip Authorization and Identity Threat Intelligence for Autonomous Electric Vehicle Ride-Hailing
+                        <span class="project-type-tag vcr-tag">VCR</span>
+                    </div>
+                    <div class="project-desc">
+                        <p>A research project protecting driverless ride-hailing from identity attacks, including account takeover, deepfakes, and fake-account farms. It checks trust throughout each trip, using synthetic rider data instead of real rider records.</p>
+                        <div class="project-category">AI & Machine Learning | ICS/OT security | Smart Mobility </div>
+                         <p><strong>Objectives:</strong></p>
+                         <ul class="feature-list">
+                             <li>To detect AI-assisted identity threats and continuously authorize trip actions while protecting rider safety, fairness and privacy.</li>
+                            </ul>                        
+                        <p><strong>Key Features:</strong></p>
+                        <ul class="feature-list">
+                            <li>Five checkpoints: pre-booking, pickup, in-ride, reroute and drop-off.</li>
+                            <li>Separate fraud and safety risk scores with explainable reasons.</li>
+                            <li>Outages alone never permit boarding or destination changes.</li>
+                            <li>Human review precedes any safety-score revocation before boarding.</li>
+                            <li>Trips under way continue instead of stopping abruptly.</li>
+                        </ul>
+                        
+                        <p><strong>Technical Details:</strong></p>
+                        <p>Isolation Forest and XGBoost assess behavioural risk, while Louvain graph analysis identifies Sybil clusters. Testing uses 100,000 synthetic personas, simulated rides, and adaptive attackers. Targets include p95 latency below 800 ms and no unsafe stops.</p>
+                      
+                        <p><strong>Technologies Used</strong> 
+                            <span class="tech-badge vcr-tech-badge">Python</span>
+                            <span class="tech-badge vcr-tech-badge">FastAPI</span>
+                            <span class="tech-badge vcr-tech-badge">PostgreSQL/PostGIS</span>
+                            <span class="tech-badge vcr-tech-badge">MLflow</span>
+                            <span class="tech-badge vcr-tech-badge">SUMO</span>
+                            <span class="tech-badge vcr-tech-badge">XGBoost</span>
+                            <span class="tech-badge vcr-tech-badge">NetworkX</span>
+                            <span class="tech-badge vcr-tech-badge">Streamlit</span>
+                        </p>
+                        
+                        <div class="project-actions">
+                            <a href="projects_vcr.html#vcr2.16" target="_blank" class="github-link vcr-github-link" aria-label="View details for Threat Intelligence for Autonomous Electric Vehicle Ride-Hailing">
+                                <i class="fas fa-external-link-alt" aria-hidden="true"></i> View Details
+                            </a>
+                            <a href="projects_vcr.html#vcr2.16" target="_blank" class="project-link" aria-label="Learn more about Threat Intelligence for Autonomous Electric Vehicle Ride-Hailing">
+                                <span class="caption">Learn More</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
             </section>
 
             <!-- RA PROJECTS SECTION  -->
@@ -1990,13 +2103,66 @@
                             </a>
                         </div>
                     </div>
-                </article>               
+                </article>    
+
+                <!-- RA Project 3.21 -->
+                <article class="project-container ra-project" data-category="ai-ml ics-ot-sec smart-mobility" data-type="ra">
+                    <div class="project-title">
+                        <span class="project-number">3.21</span>
+                        AI-Driven Attack Chain Analysis and Resilience of Agent-Based Automated CAEV Charging Infrastructure
+                        <span class="project-type-tag ra-tag">RA</span>
+                    </div>
+                    <div class="project-desc">
+                        <p>This guide sets out a research programme on cyberattacks against agent-based automated CAEV charging. A simulated cyber-physical testbed examines how compromises can spread from AI systems to charging equipment and the power grid.</p>
+                        <div class="project-category">AI & Machine Learning | ICS/OT security | Smart Mobility </div>
+                        <p><strong>Objectives:</strong></p>
+                        <ul class="feature-list">
+                            <li>To analyse multi-stage attack chains and compare static with adaptive security testing.</li>
+                            <li>To evaluate how effectively layered defences improve infrastructure resilience, entirely within a controlled simulation.</li>
+                        </ul>                        
+                        <p><strong>Key Components:</strong></p>
+                        <ul class="feature-list">
+                            <li>Digital twin covering wireless and robotic-arm charging</li>
+                            <li>Four agent types: vehicle, station, fleet management and grid</li>
+                            <li>Fifteen attack scenarios and five multi-stage chains</li>
+                            <li>AI red-team planner restricted to approved scenarios</li>
+                            <li>Four defences: artifact provenance, least-privilege identity, runtime containment and independent safety interlock</li>
+			                <li>Four baseline configurations and eight experiment groups, each run at least 30 times</li>
+                        </ul>
+                        
+                        <p><strong>Technical Details:</strong></p>
+                        <ul class="feature-list" style="margin-top: -0.5rem;">
+                            <li><strong>Simulation:</strong> Python, OpenDSS, ROS 2 and Gazebo</li>
+                            <li><strong>AI:</strong> Llama 3 via vLLM/Ollama or sandboxed API, AutoGen/CrewAI or custom agents, ChromaDB</li>
+                            <li><strong>Data and tracking:</strong> PostgreSQL, TimescaleDB or InfluxDB, MLflow or Weights & Biases</li>
+                            <li><strong>Development:</strong> Docker, Git, FastAPI, Ray or Celery, GitHub Actions or GitLab CI</li>
+                            <li><strong>Security:</strong> STRIDE, MITRE ATLAS, Ed25519 signatures, JSON Web Tokens</li>
+                        </ul>
+                      
+                        <p><strong>Technologies Used</strong> 
+                            <span class="tech-badge ra-tech-badge">Python</span>
+                            <span class="tech-badge ra-tech-badge">OpenDSS</span>
+                            <span class="tech-badge ra-tech-badge">Docker</span>
+                            <span class="tech-badge ra-tech-badge">PostgreSQL</span>
+                            <span class="tech-badge ra-tech-badge">MITRE ATLAS</span>
+                        </p>
+                        <div class="project-actions">
+                            <a href="projects_ra.html#ra3.21" target="_blank" class="github-link ra-github-link" aria-label="View details for Attack Chain Analysis for Agent-Based Automated CAEV Charging Infrastructure">
+                                <i class="fas fa-external-link-alt"></i> View Details
+                            </a>
+                            <a href="projects_ra.html#ra3.21" target="_blank" class="project-link" aria-label="Learn more about Attack Chain Analysis for Agent-Based Automated CAEV Charging Infrastructure"> 
+                                <img src="" alt="" class="project-img">
+                                <span class="caption">Learn More</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
             </section>
         </div>
     </main>
 
     <footer class="container py-4 text-center" aria-label="Footer">
-        <p>&copy; 2024 Portfolio. All rights reserved.</p>
+        <p>&copy; 2026 Portfolio. All rights reserved.</p>
     </footer>
 
     <!-- Scripts -->
