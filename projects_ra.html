@@ -1498,7 +1498,7 @@
                         <h2>AI-Driven Attack Chain Analysis and Resilience of Agent-Based Automated CAEV Charging Infrastructure</h2>
                     </div>
                 </div>
-                <p>This work describes a programme to investigate how attacks on AI-driven electric vehicle charging can spread from software into physical infrastructure, and how well layered defences contain them. The work centres on a simulated cyber-physical testbed, built one layer at a time, integrated early and validated against operational and security scenarios.</p>
+                <p>This work describes an applied project to investigate how attacks on AI-driven electric vehicle charging can spread from software into physical infrastructure, and how well layered defences contain them. The work centres on a simulated cyber-physical testbed, built one layer at a time, integrated early and validated against operational and security scenarios.</p>
 
                 <div class="module-grid">
                     <div class="module-card">
@@ -1530,39 +1530,41 @@
 
                     <div class="module-card">
                         <h4> Phase 5: Defences (months 8–10) </h4>
-                        <p> A language model composes attacks from the approved library, with chains limited to five stages and checked for logical validity. Results are compared with fixed test suites. The difference in attack success, called the Adaptive Evaluation Gap, shows what static testing may miss.</p>
+                        <p>Four layers are implemented: signed AI artifacts with provenance checks, least-privilege agent identities, runtime anomaly detection with containment, and an independent non-AI safety interlock. The interlock now also blocks wireless charging when a foreign object is detected or sensor status is unavailable. Ablation studies measure each layer's contribution, alongside performance overheads.</p>
                         <p>Four configurations support comparison:</p>
-                        <div class="t"><table>
-                        <thead>
-                        <tr>
-                        <th>Configuration</th>
-                        <th>Controller</th>
-                        <th>Defences</th>
-                        </tr>
-                        </thead>
-                        <tbody>
-                        <tr>
-                        <td>B0</td>
-                        <td>Rule-based</td>
-                        <td>None</td>
-                        </tr>
-                        <tr>
-                        <td>B1</td>
-                        <td>Agentic</td>
-                        <td>None</td>
-                        </tr>
-                        <tr>
-                        <td>B2</td>
-                        <td>Agentic</td>
-                        <td>Runtime monitoring and containment</td>
-                        </tr>
-                        <tr>
-                        <td>B3</td>
-                        <td>Agentic</td>
-                        <td>All four layers</td>
-                        </tr>
-                        </tbody>
-                        </table></div>
+                        <div class="t">
+                            <table>
+                                <thead>
+                                <tr>
+                                <th>Configuration</th>
+                                <th>Controller</th>
+                                <th>Defences</th>
+                                </tr>
+                                </thead>
+                                <tbody>
+                                <tr>
+                                <td>B0</td>
+                                <td>Rule-based</td>
+                                <td>None</td>
+                                </tr>
+                                <tr>
+                                <td>B1</td>
+                                <td>Agentic</td>
+                                <td>None</td>
+                                </tr>
+                                <tr>
+                                <td>B2</td>
+                                <td>Agentic</td>
+                                <td>Runtime monitoring and containment</td>
+                                </tr>
+                                <tr>
+                                <td>B3</td>
+                                <td>Agentic</td>
+                                <td>All four layers</td>
+                                </tr>
+                                </tbody>
+                            </table>
+                        </div>
                     </div>
                     <div class="module-card">
                         <h4> Phase 6: Evaluation and validation (months 10–12)</h4>
