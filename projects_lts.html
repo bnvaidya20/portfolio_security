@@ -1234,6 +1234,55 @@
                     <p>This project delivers a scalable, legally mindful, and ethically governed attribution framework that bridges OSINT, malware analysis, and behavioral analytics. It enhances national-security and enterprise-defense postures by transforming disparate open-source signals into actionable, attribution-grade cyber threat intelligence—supporting proactive detection, informed response, and long-term adversary understanding.</p>
                 </div>
             </div>
+
+            <!-- Project 1.20 -->
+            <div class="project" id="lts1.20">
+                <div class="project-header">
+                    <div>
+                        <span class="project-number">1.20</span>
+                        <h2>AI Security, AI Crime &amp; Cyber Threat Intelligence Hub</h2>
+                    </div>
+                    <a href="https://github.com/bnvaidya20/ai-crime-cti-hub" class="github-link" target="_blank">View on GitHub</a>
+                </div>
+                
+                <p>The Hub is a curated collection of open-source tools, references and two companion guides on how criminals exploit AI. It is organized around the investigation lifecycle of AI-enabled crime, from detecting early signals to assessing sector impact.</p>
+                <p>Its tool directory covers four areas:</p>
+                <ul>
+                    <li><strong>Threat intelligence:</strong> MISP, OpenCTI, IntelOwl and YETI help collect, enrich, correlate and share indicators.</li>
+                    <li><strong>Dark web investigation:</strong> TorBot, OnionIngestor, Photon and the Ahmia crawler support discovery and monitoring of underground services.</li>
+                    <li><strong>Identity and synthetic fraud:</strong> FaceForensics++, the DFDC dataset, Freq and FakeNewsNet support research on deepfakes, suspicious domain names and disinformation.</li>
+                    <li><strong>Infrastructure analysis:</strong> SpiderFoot, Maltrail, Amass, CyberChef and Suricata help map and examine criminal infrastructure and traffic.</li>
+                </ul>
+                <p>The Hub notes that most are general-purpose tools that need custom tags, rules or models for AI-related crime. It urges lawful use, including authorization before active scanning, isolated dark web collection and data minimization. It also offers regional practices for North America, the European Union and Asia-Pacific, plus community resources such as MITRE ATLAS, OWASP and the AI Incident Database.</p>
+                <h4>Guide 1: Criminal Misuse of AI Systems</h4>
+                <p>Guide 1 argues that AI lowers the barrier to cybercrime while increasing its scale, speed and adaptability. It describes AI as a tool, a target and a vector for delivering new threats.</p>
+                <p>As a <strong>tool</strong>, AI can produce malware that changes form, help discover and exploit vulnerabilities, automate network probing, personalize phishing and clone voices. It can also generate disinformation or fake events designed to move financial markets.</p>
+                <p>As a <strong>target</strong>, AI systems face training data poisoning, hidden backdoors, extraction of sensitive data and jailbreaks. The guide also describes a criminal service market offering malicious language models and deepfake kits for bypassing identity checks.</p>
+                <p>Its defenses fall into three layers:</p>
+                <ul>
+                    <li><strong>Behavioral detection</strong> combines network, endpoint, identity, cloud and application telemetry. Anomalies should be investigated, not automatically treated as malicious.</li>
+                    <li><strong>Model assurance</strong> includes red-teaming, robustness testing, data checks, artifact signing and supply-chain provenance. Adversarial training does not provide universal protection.</li>
+                    <li><strong>Content provenance</strong> uses Content Credentials (C2PA), watermarks, detectors and email authentication. These cannot prove that content is truthful, or that unsigned content is fake, so high-consequence requests need independent verification.</li>
+                </ul>
+                <h4>Guide 2: Identity-Based Threats Involving AI Agents</h4>
+                <p>Guide 2 focuses on autonomous agents that plan, use tools and act with delegated credentials. Their expanding non-human identities make permissions and decision-making major attack targets.</p>
+                <p>It identifies four core threats:</p>
+                <ul>
+                    <li><strong>Indirect prompt injection:</strong> Hidden instructions in emails or webpages can turn a trusted agent into a "confused deputy" that misuses its own legitimate access.</li>
+                    <li><strong>Shadow agents:</strong> Unmanaged agents and orphaned long-lived tokens can give attackers persistent access.</li>
+                    <li><strong>Synthetic identity fraud:</strong> Agent swarms can build convincing personas over months to defeat onboarding checks.</li>
+                    <li><strong>Agent impersonation and tool poisoning:</strong> Malicious tools can hijack an agent's context or steal session tokens.</li>
+                </ul>
+                <p>Illustrative scenarios show a poisoned invoice redirecting a large payment, and contaminated shared memory causing an assistant to create an administrator account.</p>
+                <p>The proposed defense applies <strong>Zero Trust</strong> principles. Agents should receive distinct workload identities and short-lived, task-bound access, ideally through a broker so that they hold no credentials directly. Components that read untrusted content should be separated from those that execute privileged actions, supported by sandboxing and default-deny network egress.</p>
+                <p>Actions are tiered by risk. Low-risk reads are automatic and logged, reversible writes require policy checks and rollback, and financial transfers, identity provisioning or permanent deletion require multi-factor human approval of the exact action through a separate channel.</p>
+                <p>A second model can monitor the primary agent, but it may also be deceived. Final authorization must therefore rest on deterministic rules enforced outside both models.</p>
+
+                <div class="highlight-box">
+                    <h4>Overall Takeaway</h4>
+                    <p>Together, these materials connect investigation, threat analysis and defense. Their central message is that no single detector, filter or model is enough. Organizations need layered controls, verifiable identities, limited privileges, monitoring and independent verification of consequential actions.</p>
+                </div>
+            </div>
         </div>
         
         <footer>
