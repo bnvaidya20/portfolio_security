@@ -1351,6 +1351,101 @@
                     </div>                    
             </div>
 
+            <!-- Project 2.17 -->
+            <div class="project" id="vcr2.17">
+                <div class="project-header">
+                    <div>
+                        <span class="project-number">2.17</span>
+                        <h2>AI-Driven Attack Chain Analysis and Resilience of Agent-Based Automated CAEV Charging Infrastructure</h2>
+                    </div>
+                </div>
+                <p>This work describes an applied project to investigate how attacks on AI-driven electric vehicle charging can spread from software into physical infrastructure, and how well layered defences contain them. The work centres on a simulated cyber-physical testbed, built one layer at a time, integrated early and validated against operational and security scenarios.</p>
+
+                <div class="module-grid">
+                    <div class="module-card">
+                        <h4>Phase 1: Threat modelling (months 1–2)</h4>
+                        <p>The system is divided into six trust zones. Threats are identified using STRIDE and MITRE ATLAS, then connected into attack-chain graphs showing how one compromise enables the next. Risks specific to wireless and robotic-arm charging receive separate analysis.</p>
+                    </div>
+                    
+                    <div class="module-card">
+                        <h4>Phase 2: Digital twin (months 2–5)</h4>
+                        <p>OpenDSS models the distribution grid, and simplified models represent the two charging methods. Vehicle, station, fleet management and grid agents coordinate charging. Mock registries supply models, tools, data and configurations, while monitoring collects telemetry across the system. Baseline runs confirm normal and peak-demand behaviour.</p>
+                    </div>
+                    
+                    <div class="module-card">
+                        <h4>Phase 3: Attack scenarios (months 4–7)</h4>
+                        <p>Fifteen scenarios are defined:</p>
+                        <ul class="feature-list">
+                            <li>Four development scenarios cover data poisoning, model backdoors, version rollback and validation manipulation.</li>
+                            <li>Seven deployment scenarios cover prompt injection, message and state tampering, unauthorised tool use, false charger signals and suppressed foreign-object detection.</li>
+                            <li>Four supply-chain scenarios cover compromised updates, tools, configurations and shared libraries.</li>
+                        </ul> 
+                        <p>Five multi-stage chains (C1–C5) combine these to examine consequences such as charging failure, voltage violations, transformer overload and unsafe wireless charging.</p>
+                    </div>
+
+                    <div class="module-card">
+                        <h4> Phase 4: AI red-team evaluation (months 6–9)</h4>
+                        <p> A language model composes attacks from the approved library, with chains limited to five stages and checked for logical validity. Results are compared with fixed test suites. The difference in attack success, called the Adaptive Evaluation Gap, shows what static testing may miss.</p>
+
+                    </div>
+
+                    <div class="module-card">
+                        <h4> Phase 5: Defences (months 8–10) </h4>
+                        <p>Four layers are implemented: signed AI artifacts with provenance checks, least-privilege agent identities, runtime anomaly detection with containment, and an independent non-AI safety interlock. The interlock now also blocks wireless charging when a foreign object is detected or sensor status is unavailable. Ablation studies measure each layer's contribution, alongside performance overheads.</p>
+                        <p>Four configurations support comparison:</p>
+                        <div class="t">
+                            <table>
+                                <thead>
+                                <tr>
+                                <th>Configuration</th>
+                                <th>Controller</th>
+                                <th>Defences</th>
+                                </tr>
+                                </thead>
+                                <tbody>
+                                <tr>
+                                <td>B0</td>
+                                <td>Rule-based</td>
+                                <td>None</td>
+                                </tr>
+                                <tr>
+                                <td>B1</td>
+                                <td>Agentic</td>
+                                <td>None</td>
+                                </tr>
+                                <tr>
+                                <td>B2</td>
+                                <td>Agentic</td>
+                                <td>Runtime monitoring and containment</td>
+                                </tr>
+                                <tr>
+                                <td>B3</td>
+                                <td>Agentic</td>
+                                <td>All four layers</td>
+                                </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="module-card">
+                        <h4> Phase 6: Evaluation and validation (months 10–12)</h4>
+                        <p> A language model composes attacks from the approved library, with chains limited to five stages and checked for logical validity. Results are compared with fixed test suites. The difference in attack success, called the Adaptive Evaluation Gap, shows what static testing may miss.</p>
+                        <p>Eight experiment groups are each run at least 30 times. The main comparisons use a mixed wireless and robotic fleet with matched random seeds, while two single-method groups compare the charging technologies. Five hypotheses ask whether:</p>
+                        <ul>
+                            <li>agentic control expands the attack surface;</li>
+                            <li>chained attacks increase operational impact;</li>
+                            <li>wireless and robotic charging carry different risks;</li>
+                            <li>adaptive testing finds more than static testing; and</li>
+                            <li>layered defences reduce attack success and impact.</li>
+                        </ul>
+                        <p>Analysis includes significance tests, effect sizes, confidence intervals, multiple-comparison corrections and sensitivity testing. A reproducibility audit reruns selected experiments.</p>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    <h4>Governance and deliverables</h4>
+                    <p>All testing remains within a simulation. Scenario review, restricted access, abstract attack descriptions and publication screening limit dual-use risk. Expected outputs include a packaged testbed, documentation, a scenario catalogue, experimental results and two manuscript drafts. Each phase ends with validation checkpoints that must be met before the next proceeds.</p>
+                </div>
+            </div>  
         </div>
         
         <footer>
